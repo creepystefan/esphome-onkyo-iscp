@@ -33,4 +33,5 @@ uart_tcp_client:
       - logger.log: onkyo off
 ```
 
--helpfull Links
+- helpfull Links
+https://sudonull.com/post/9179-Onkyos-ISCP-eISCP-protocol-control-of-Onkyo-devices-over-the-network
