@@ -15,14 +15,10 @@ tcp_uart:
 
 switch:
   - platform: onkyo_iscp
-    id: onkyo_power
-    name: "Onkyo Power"
-    type: power   # optional, da Standardwert
-
-  - platform: onkyo_iscp
-    id: onkyo_mute
-    name: "Onkyo Mute"
-    type: mute
+    power:
+      id: onkyo_power_switch
+    mute:
+      id: onkyo_mute_switch
 
 number:
   - platform: onkyo_iscp
