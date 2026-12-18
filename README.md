@@ -15,8 +15,7 @@ tcp_uart:
 
 switch:
   - platform: onkyo_iscp
-    power:
-      id: onkyo_power_switch
+    power: {}   # use automatic "Onkyo Power" name and id
     mute:
       id: onkyo_mute_switch
 
