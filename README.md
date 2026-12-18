@@ -4,7 +4,6 @@ ESPHome - Control Onkyo over ISCP over IP Network
 
 ```yaml
 external_components:
-  #- source: github://nebulous/esphome-uart-link
   - source: github://creepystefan/esphome-onkyo-iscp
 
 tcp_uart:
