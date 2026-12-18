@@ -1,7 +1,7 @@
 import esphome.codegen as cg
 import esphome.config_validation as cv
 from esphome.components import switch
-from esphome.const import CONF_POWER
+from esphome.const import CONF_POWER, CONF_NAME
 from .. import onkyo_iscp_ns, OnkyoISCP, CONF_ONKYO_ISCP_ID
 
 CODEOWNERS = ["@creepystefan"]
