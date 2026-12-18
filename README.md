@@ -5,11 +5,10 @@ ESPHome - Control Onkyo over ISCP over IP Network
 ```yaml
 external_components:
   - source: github://nebulous/esphome-uart-link
-  - source: github://creepystefan//esphome-onkyo-iscp
+  #- source: github://creepystefan//esphome-onkyo-iscp
 
 tcp_uart:
   - id: onkyo_tcp
-    role: client
     host: xxx.xxx.xxx.xxx  # IP Address of your Onkyo
     port: 60128       # allways 60128, validate on 60128 
 
