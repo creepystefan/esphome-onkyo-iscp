@@ -5,7 +5,6 @@
 namespace esphome {
 namespace onkyo_iscp {
 
-//static const char *const TAG = "onkyo_iscp";
 ESPHOME_LOG_TAG(TAG, "onkyo_iscp");
 
 void OnkyoISCP::dump_config() {
