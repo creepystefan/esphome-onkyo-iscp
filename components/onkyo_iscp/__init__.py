@@ -28,11 +28,11 @@ CONF_ONKYO_ISCP_ID = "onkyo_iscp_id"
 
 
 CONFIG_SCHEMA = cv.All(
+    cv.require_esphome_version(2026, 10, 0),
     cv.Schema({cv.GenerateID(): cv.declare_id(OnkyoISCP)})
     .extend(uart.UART_DEVICE_SCHEMA)
     .extend(cv.COMPONENT_SCHEMA),
     #_validate_esphome_version,
-    cv.require_esphome_version(2026, 10, 0),
 )
 
 
